@@ -1,0 +1,19 @@
+# 🤖 Agente de Testes Python com IA
+
+Este projeto implementa um agente de inteligência artificial que gera testes unitários para código Python, utilizando a biblioteca **LangChain** e o serviço **Azure OpenAI**. O agente recebe um arquivo de código-fonte e cria automaticamente um arquivo de testes (`test_<nome_do_arquivo>.py`) compatível com a biblioteca `pytest`.
+
+## 🚀 Como Rodar o Projeto
+
+Siga os passos abaixo para configurar e executar o agente.
+
+### Pré-requisitos
+
+Certifique-se de que você tem o **Python 3.x** instalado.
+
+### 1. Configuração do Ambiente
+
+Primeiro, clone este repositório para a sua máquina local:
+
+```bash
+git clone <URL_DO_SEU_REPOSITORIO>
+cd <nome_do_seu_repositorio>
